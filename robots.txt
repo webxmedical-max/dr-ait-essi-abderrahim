@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Sitemap: https://dr-ait-essi-abderrahim.webxmed.ma/sitemap.xml
